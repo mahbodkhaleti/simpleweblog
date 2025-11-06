@@ -1,0 +1,35 @@
+<form method="post">
+  {% csrf_token %}
+  {{ form.non_field_errors }}
+  <div>
+    {{ form.username.label_tag }}<br>
+    {{ form.username }}<br>
+    {{ form.username.errors }}
+  </div>
+
+  <div>
+    {{ form.email.label_tag }}<br>
+    {{ form.email }}<br>
+    {{ form.email.errors }}
+  </div>
+
+  <div>
+    {{ form.full_name.label_tag }}<br>
+    {{ form.full_name }}<br>
+    {{ form.full_name.errors }}
+  </div>
+
+  <div>
+    {{ form.password1.label_tag }}<br>
+    {{ form.password1 }}<br>
+    {{ form.password1.errors }}
+  </div>
+
+  <div>
+    {{ form.password2.label_tag }}<br>
+    {{ form.password2 }}<br>
+    {{ form.password2.errors }}
+  </div>
+
+  <button type="submit">Register</button>
+</form>
